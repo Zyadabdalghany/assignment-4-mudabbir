@@ -1,0 +1,15 @@
+@media all and (width<1028px){
+    .third{
+        grid-template-areas:
+        "cell3 cell1"
+        "cell2 cell2"
+        "cell2 cell2"
+        "cell5 cell7"
+        "cell4 cell6"
+        "cell4 cell6"
+        
+        ;
+    }
+
+
+}
